@@ -33,3 +33,34 @@ This project implements **LSB (Least Significant Bit) Steganography**. Every pix
 ```bash
 git clone https://github.com/cybernova-ai/Steganography-Tool.git
 cd Steganography-Tool
+
+Steganography-Tool/
+│
+├── app.py                          ← Main integrated Streamlit app
+├── encode.py                       ← Module 1: LSB Encoding (Gauri, Aman & Team)
+├── decode.py                       ← Module 2: LSB Decoding (Veera, Shreyaj, Vatsal & Team)
+├── encryption.py                   ← Module 3: Encryption (Arpita & Rakshita)
+├── requirements.txt                ← Dependencies (Muskan)
+├── README.md                       ← This file (Srajit)
+│
+└── sample\_images/                  ← Test images (Archana)
+    ├── sample\_01\_sunset\_800x600.png
+    ├── sample\_02\_ocean\_1024x768.png
+    └── ...
+
+
+---
+
+## ⚠️ Important Notes
+
+- ✅ **Use PNG or BMP images only**
+- ❌ **JPEG is NOT supported** — JPEG compression destroys the hidden bits
+- 📏 **Larger images can store longer messages**
+- 🔒 **If you encode with a password, you must use the same password to decode**
+
+---
+
+## ❤️ Built with Love by UpToSkills Interns
+
+**Happy Steganography! 🕵️✨**
+
