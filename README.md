@@ -25,15 +25,43 @@ This project implements **LSB (Least Significant Bit) Steganography**. Every pix
 | 📋 Requirements | Python dependency management | Muskan |
 | 📝 Documentation | README and project documentation | Srajit |
 
----
-
 ## 🚀 How to Run the App
 
 ### Step 1: Clone the Repository
 ```bash
 git clone https://github.com/cybernova-ai/Steganography-Tool.git
 cd Steganography-Tool
+---
+Step 2: Create a Virtual Environment
+python -m venv venv
 
+Step 3: Activate the Virtual Environment
+On Windows:
+.\venv\Scripts\activate
+On Mac/Linux:
+source venv/bin/activate
+
+Step 4: Install Required Libraries
+pip install -r requirements.txt
+
+Step 5: Run the App
+streamlit run app.py
+The app will open automatically in your browser at http://localhost:8501
+
+🔄 How the App Works
+🔐 Encode Mode (Hide a message)
+Upload a PNG or BMP carrier image
+Type your secret message
+Optionally enter a password to encrypt the message (Arpita & Rakshita's module)
+Click Encode — the message gets hidden inside the image pixels (Gauri & Aman's module)
+Download the stego-image (looks identical to the original!)
+🔓 Decode Mode (Reveal a message)
+Upload the stego-image (the one downloaded after encoding)
+Enter the password if encryption was used
+Click Decode — the hidden message is extracted (Veera, Shreyaj & Vatsal's module)
+The original secret message is displayed!
+
+📁 Project Structure
 Steganography-Tool/
 │
 ├── app.py                          ← Main integrated Streamlit app
